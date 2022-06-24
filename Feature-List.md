@@ -1,20 +1,20 @@
 # Businesses
 
-### Create
+> ### Create
 
-Users can create a business that they own
+> Users can create a business that they own
 
-### Read
+> ### Read
 
-Users can view businesses and see their details
+> Users can view businesses and see their details
 
-### Update
+> ### Update
 
-Business owners can update their businesses details
+> Business owners can update their businesses details
 
-### Delete
+> ### Delete
 
-Business owners can delete businesses that they own
+> Business owners can delete businesses that they own
 
 # Reviews / ratings
 
