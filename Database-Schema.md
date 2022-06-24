@@ -1,1 +1,1 @@
-![database](https://github.com/Patricus/yummies/blob/main/yelp-database.jpg
+![](https://github.com/Patricus/yummies/blob/main/yelp-database.jpg)
