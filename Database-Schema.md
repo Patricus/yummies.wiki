@@ -1,1 +1,1 @@
-![](https://github.com/Patricus/yummies/blob/main/db-schema.png
+![](https://github.com/Patricus/yummies/blob/main/db-schema.png)
